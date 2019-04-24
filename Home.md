@@ -1,1 +1,1 @@
-Welcome to the fuzzywuzzy wiki!Hello Bug Hunter
+Welcome to the fuzzywuzzy wiki!
